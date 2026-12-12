@@ -398,3 +398,33 @@ ol,ul{list-style:none;padding:0}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+/* ---------- Basys Print: operating property; the vertical facade is shown whole, the concept is labelled on its own */
+.dz-ph.bp-v{width:auto;height:clamp(165px,18vw,270px);aspect-ratio:721/1280}
+.bph{margin-top:var(--hdr);background:var(--ink);color:#fff;padding:clamp(36px,5vw,72px) 0}
+.bph-in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(28px,5vw,96px);align-items:end}
+.bph .kick a{color:inherit}
+.bph h1{font-size:clamp(56px,9vw,150px);line-height:.92;margin:14px 0 22px}
+.bph-s{max-width:600px;margin:0 0 28px;color:rgba(255,255,255,.86)}
+.bph .facts{max-width:600px;margin:0;border-color:var(--rule-d)}
+.bph .facts div{border-color:var(--rule-d)}.bph .facts dt{color:var(--mute-d)}.bph .facts dd{color:var(--acc-l)}
+.bph-f{margin:0}
+.bph-ph{width:min(100%,calc((100svh - var(--hdr) - 150px) * 721 / 1280));aspect-ratio:721/1280;margin-left:auto}
+.bph-f figcaption{font-size:13px;color:var(--mute-d);margin-top:10px;text-align:right}
+.bpg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,40px)}
+.bpg-ph{width:100%;aspect-ratio:16/9}
+.bpg figcaption{font-size:13px;color:var(--mute);margin-top:10px}
+.bpc{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(28px,5vw,96px);align-items:end}
+.bpc .sec-h{margin-bottom:0}
+.bpc-tag{display:inline-block;margin:22px 0 0;padding:6px 12px;border:1px solid var(--acc);color:var(--acc-d);font:700 12px/1.3 var(--body);letter-spacing:.12em;text-transform:uppercase}
+.bpc .acts{margin-top:28px}
+.bpc-f{margin:0}
+.bpc-ph{width:min(100%,calc(80svh * 760 / 1350));aspect-ratio:760/1350;margin-left:auto}
+.bpc-f figcaption{font-size:14px;font-weight:700;margin-top:10px;text-align:right}
+@media (max-width:800px){
+  .bph-in,.bpc{grid-template-columns:1fr}
+  .bph-ph,.bpc-ph{width:100%;margin:0}
+  .bph-f figcaption,.bpc-f figcaption{text-align:left}
+}
+@media (max-width:600px){.bpg{grid-template-columns:1fr}}
+@media (max-width:900px){.dz-ph.bp-v{height:54vw;width:auto}}
