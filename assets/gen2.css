@@ -360,6 +360,39 @@ ol,ul{list-style:none;padding:0}
   .hero-cap{opacity:1}
 }
 
+
+/* ---------- Project 8V: its own page (renders + simplified scheme) */
+.v8-note{font-size:14px;color:var(--mute);margin:12px 0 0}
+.dz-ph.v8-ph{aspect-ratio:auto;height:clamp(200px,18vw,270px);width:auto}
+.dz-ph.v8-ph img{width:auto;height:100%;object-fit:contain}
+.v8h{margin-top:var(--hdr);position:relative;min-height:calc(100svh - var(--hdr));display:flex;align-items:flex-end;background:var(--ink);color:#fff;overflow:hidden}
+.v8h picture,.v8h-img{position:absolute;inset:0;width:100%;height:100%}
+.v8h-img{object-fit:cover}
+.v8h::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,13,11,0) 30%,rgba(14,13,11,.6) 58%,rgba(14,13,11,.9) 100%)}
+.v8h-tx{position:relative;z-index:1;width:100%;padding-top:40px;padding-bottom:clamp(32px,5vw,64px)}
+.v8h-tx .kick a{color:inherit}
+.v8h h1{font-size:clamp(56px,9vw,150px);line-height:.92;margin:14px 0 18px}
+.v8h-s{max-width:640px;margin:0;color:rgba(255,255,255,.86)}
+.v8b{padding:var(--sec) 0}
+.v8b.band{background:var(--band)}
+.v8g{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(16px,2.4vw,40px);align-items:end}
+.v8g-ph{display:block;width:100%}
+.v8g-ph img{display:block;width:100%;height:auto}
+.v8g figcaption{font-size:13px;color:var(--mute);margin-top:10px}
+.v8s{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(28px,4vw,72px);align-items:start}
+.v8s-fig{margin:0}
+.v8s-fig img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+.v8s-fig figcaption{font-size:13px;color:var(--mute);margin-top:10px}
+.v8s-leg{list-style:none;margin:0 0 22px;padding:0}
+.v8s-leg li{display:flex;align-items:center;gap:14px;padding:11px 0;border-top:1px solid var(--rule)}
+.v8s-leg li:last-child{border-bottom:1px solid var(--rule)}
+.v8s-leg b{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#26382e;color:#fff;font-size:14px}
+.v8s-red{display:flex;align-items:center;gap:14px;margin:0 0 22px}
+.v8s-red i{flex:none;width:30px;border-top:4px solid #9b4c43}
+.v8s .acts{margin-top:28px}
+@media (max-width:900px){.v8s{grid-template-columns:1fr}}
+@media (max-width:700px){.v8h{min-height:calc(88svh - var(--hdr))}.v8g{grid-template-columns:1fr}}
+
 /* ---------- reduced motion: everything is shown at once, nothing moves on its own */
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

@@ -26,7 +26,9 @@
 
   // ---------- scroll scenes
   const hdr = document.getElementById('hdr');
-  const hero = document.querySelector('.hero'), win = hero.querySelector('[data-win]'), wimg = win.querySelector('img');
+  const hero = document.querySelector('.hero');
+  if (hero) { // the scroll scenes live on the one-page home only
+  const win = hero.querySelector('[data-win]'), wimg = win.querySelector('img');
   const heroTx = hero.querySelector('.hero-tx'), anchor = hero.querySelector('.hero-anchor');
   const tr = document.querySelector('[data-tr]'), yr = tr.querySelector('.yr');
   const hz = document.querySelector('[data-hz]'), track = hz.querySelector('.hz-track');
@@ -90,6 +92,7 @@
   addEventListener('load', () => { measure(); req(); });
   document.fonts && document.fonts.ready.then(() => { measure(); req(); });
   measure(); frame();
+  }
 
   // ---------- reveals and counters
   const fmt = (n, sep) => sep ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, sep === ' ' ? ' ' : sep) : String(n);
