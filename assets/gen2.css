@@ -131,11 +131,11 @@ ol,ul{list-style:none;padding:0}
 .stm-p{margin-top:clamp(28px,4vw,56px);font:600 clamp(28px,3.9vw,64px)/1.14 var(--head);letter-spacing:-.02em;max-width:22ch;max-width:min(100%,1240px)}
 .js:not(.rm) .stm-p span{opacity:.16;transition:opacity .4s}
 .js .stm-p span.lit{opacity:1}
-.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(56px,8vw,120px);border-top:1px solid var(--ink)}
+.nums{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,.7fr) minmax(0,1.45fr) minmax(0,1fr);margin-top:clamp(56px,8vw,120px);border-top:1px solid var(--ink)}
 .nums div{padding:26px var(--pad) 0 0;border-right:1px solid var(--rule);padding-right:20px}
 .nums div+div{padding-left:clamp(16px,2vw,32px)}
 .nums div:last-child{border-right:0}
-.nums dd{font:600 clamp(44px,5.6vw,98px)/1 var(--head);letter-spacing:-.03em;white-space:nowrap}
+.nums dd{font:600 clamp(40px,5vw,92px)/1 var(--head);letter-spacing:-.03em;white-space:nowrap}
 .nums dt{margin-top:14px;font-size:14px;color:var(--mute);max-width:200px}
 .nums.sm{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:36px}
 .nums.sm div{padding-bottom:24px;border-bottom:1px solid var(--rule)}
